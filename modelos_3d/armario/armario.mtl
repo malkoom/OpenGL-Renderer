@@ -1,0 +1,98 @@
+# Apple ModelI/O MTL File: armario.mtl
+
+newmtl wire_103064016
+	map_Kd wire_103064016-color.png
+	Kd 1 1 1
+	Ka 0 0 0
+	Ks 0
+	ao 0
+	subsurface 0
+	map_metallic wire_103064016-metallic.png
+	specularTint 0
+	map_roughness wire_103064016-roughness.png
+	anisotropicRotation 0
+	sheen 0.05
+	sheenTint 0
+	clearCoat 0
+	clearCoatGloss 0
+
+newmtl wire_191148096
+	map_Kd wire_191148096-color.png
+	Kd 1 1 1
+	Ka 0 0 0
+	Ks 0
+	ao 0
+	subsurface 0
+	map_metallic wire_191148096-metallic.png
+	specularTint 0
+	map_roughness wire_191148096-roughness.png
+	anisotropicRotation 0
+	sheen 0.05
+	sheenTint 0
+	clearCoat 0
+	clearCoatGloss 0
+
+newmtl wire_041023005
+	map_Kd wire_041023005-color.png
+	Kd 1 1 1
+	Ka 0 0 0
+	Ks 0
+	ao 0
+	subsurface 0
+	map_metallic wire_041023005-metallic.png
+	specularTint 0
+	map_roughness wire_041023005-roughness.png
+	anisotropicRotation 0
+	sheen 0.05
+	sheenTint 0
+	clearCoat 0
+	clearCoatGloss 0
+
+newmtl wire_092017054
+	map_Kd wire_092017054-color.png
+	Kd 1 1 1
+	Ka 0 0 0
+	Ks 0
+	ao 0
+	subsurface 0
+	map_metallic wire_092017054-metallic.png
+	specularTint 0
+	map_roughness wire_092017054-roughness.png
+	anisotropicRotation 0
+	sheen 0.05
+	sheenTint 0
+	clearCoat 0
+	clearCoatGloss 0
+
+newmtl wire_000000000
+	map_Kd wire_000000000-color.png
+	Kd 1 1 1
+	Ka 0 0 0
+	Ks 0
+	ao 0
+	subsurface 0
+	map_metallic wire_000000000-metallic.png
+	specularTint 0
+	map_roughness wire_000000000-roughness.png
+	anisotropicRotation 0
+	sheen 0.05
+	sheenTint 0
+	clearCoat 0
+	clearCoatGloss 0
+
+newmtl wire_052125065
+	map_Kd wire_052125065-color.png
+	Kd 1 1 1
+	Ka 0 0 0
+	Ks 0
+	ao 0
+	subsurface 0
+	map_metallic wire_052125065-metallic.png
+	specularTint 0
+	map_roughness wire_052125065-roughness.png
+	anisotropicRotation 0
+	sheen 0.05
+	sheenTint 0
+	clearCoat 0
+	clearCoatGloss 0
+

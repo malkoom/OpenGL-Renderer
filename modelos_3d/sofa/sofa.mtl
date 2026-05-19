@@ -1,0 +1,114 @@
+# Apple ModelI/O MTL File: sofa.mtl
+
+newmtl Material__27
+	map_Kd Material__27-color.png
+	Kd 1 1 1
+	Ka 0 0 0
+	Ks 0
+	ao 0
+	subsurface 0
+	map_metallic Material__27-metallic.png
+	specularTint 0
+	map_roughness Material__27-roughness.png
+	anisotropicRotation 0
+	sheen 0.05
+	sheenTint 0
+	clearCoat 0
+	clearCoatGloss 0
+
+newmtl Material__28
+	map_Kd Material__28-color.png
+	Kd 1 1 1
+	Ka 0 0 0
+	Ks 0
+	ao 0
+	subsurface 0
+	map_metallic Material__28-metallic.png
+	specularTint 0
+	map_roughness Material__28-roughness.png
+	anisotropicRotation 0
+	sheen 0.05
+	sheenTint 0
+	clearCoat 0
+	clearCoatGloss 0
+
+newmtl wire_132192219
+	map_Kd wire_132192219-color.png
+	Kd 1 1 1
+	Ka 0 0 0
+	Ks 0
+	ao 0
+	subsurface 0
+	map_metallic wire_132192219-metallic.png
+	specularTint 0
+	map_roughness wire_132192219-roughness.png
+	anisotropicRotation 0
+	sheen 0.05
+	sheenTint 0
+	clearCoat 0
+	clearCoatGloss 0
+
+newmtl wire_125040136
+	map_Kd wire_125040136-color.png
+	Kd 1 1 1
+	Ka 0 0 0
+	Ks 0
+	ao 0
+	subsurface 0
+	map_metallic wire_125040136-metallic.png
+	specularTint 0
+	map_roughness wire_125040136-roughness.png
+	anisotropicRotation 0
+	sheen 0.05
+	sheenTint 0
+	clearCoat 0
+	clearCoatGloss 0
+
+newmtl wire_126093208
+	map_Kd wire_126093208-color.png
+	Kd 1 1 1
+	Ka 0 0 0
+	Ks 0
+	ao 0
+	subsurface 0
+	map_metallic wire_126093208-metallic.png
+	specularTint 0
+	map_roughness wire_126093208-roughness.png
+	anisotropicRotation 0
+	sheen 0.05
+	sheenTint 0
+	clearCoat 0
+	clearCoatGloss 0
+
+newmtl wire_086086086
+	map_Kd wire_086086086-color.png
+	Kd 1 1 1
+	Ka 0 0 0
+	Ks 0
+	ao 0
+	subsurface 0
+	map_metallic wire_086086086-metallic.png
+	specularTint 0
+	map_roughness wire_086086086-roughness.png
+	anisotropicRotation 0
+	sheen 0.05
+	sheenTint 0
+	clearCoat 0
+	clearCoatGloss 0
+
+newmtl wire_084166149
+	map_Kd wire_084166149-color.png
+	Kd 1 1 1
+	Ka 0 0 0
+	Ks 0
+	ao 0
+	subsurface 0
+	map_metallic wire_084166149-metallic.png
+	specularTint 0
+	map_roughness wire_084166149-roughness.png
+	anisotropicRotation 0
+	sheen 0.05
+	sheenTint 0
+	clearCoat 0
+	clearCoatGloss 0
+
